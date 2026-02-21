@@ -29,7 +29,7 @@ A responsive, clean and simple [Hexo](http://hexo.io) theme for a personal websi
 - Support for local search
 - Projects list
 - I18n support
-- Disqus / Utterances
+- Disqus / Utterances / Giscus
 - Google analytics / Baidu Tongji / [Umami Analytics](https://umami.is) 
 - Font Awesome icons
 - Simplicity
@@ -306,7 +306,7 @@ Only JQuery will be loaded from the specified CDN.
 
 ### Comments
 
-Cactus supports two commenting systems: [Disqus](https://disqus.com) and [Utterances](https://utteranc.es).
+Cactus supports three commenting systems: [Disqus](https://disqus.com), [Utterances](https://utteranc.es), and [Giscus](https://giscus.app/).
 
 #### Disqus
 
@@ -337,12 +337,37 @@ utterances:
   theme: themename
 ```
 
-where each of the parameters are the respective values ​​provided during the configuration of the Utterances:
+where each of the parameters are the respective values provided during the configuration of the Utterances:
 
 * `repo`:  the repository Utterances will connect to.
 * `issue_term`: the mapping between blog posts and GitHub issues.
 * `label`: the label that will be assigned to issues created by Utterances
 * `theme`: the selected Utterances theme.
+
+#### Giscus
+
+First, follow the instructions on the [oficial website](https://giscus.app/) to setup a Github discussion manager Discus will connect to.
+
+Next, update the `_config.yml` file:
+
+```yml
+giscus:
+  enabled: true
+  repo: owner/githubrepo
+  repo_id: repo_id
+  category: github_discussion_category
+  category_id: category_id
+  mapping: pathname
+  strict: 0
+  reactions_enabled: 1
+  emit_metadata: 0
+  input_position: bottom
+  theme: themename
+  lang: en
+  loading:
+```
+
+where each of the parameters are the respective values provided during the configuration of the Giscus.
 
 ### Code Highlighting
 
