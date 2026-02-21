@@ -180,6 +180,22 @@ utterances:
   label: Comment
   theme: github-dark
 
+# Fill in your Giscus data to enable Giscus comments
+giscus:
+  enabled: false
+  repo: owner/githubrepo
+  repo_id: repo_id
+  category: github_discussion_category
+  category_id: category_id
+  mapping: pathname
+  strict: 0
+  reactions_enabled: 1
+  emit_metadata: 0
+  input_position: bottom
+  theme: dark
+  lang: en
+  loading: 
+
 # Fill in your Google Analytics tracking ID to enable Google Analytics.
 google_analytics:
   enabled: false
