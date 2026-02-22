@@ -60,6 +60,23 @@
   <% } %>
 </section>
 
+<%# the following code is copied from https://henrypaik1.github.io/2019/01/29/theme-tweak/ %>
+<section id="categories">
+  <div class="category-list-title">
+      <span class="h1"><a href="<%- url_for("categories") %>"><%= __('nav.category') %></a></span>
+      <% var visibleCategories = 0 %>
+      <% site.categories.each(function(cat){ %>
+        <% if (cat.length) { %>
+          <% visibleCategories += 1 %>
+        <% } %>
+      <% }) %>
+      <%- _p('counter.categories', visibleCategories) %>
+  </div>
+  <div class="category-list">
+    <%- list_categories() %>
+  </div>
+</section>
+
 <% if (site.data.projects) { %>
 <section id="projects">
   <span class="h1"><a href="<%- url_for(theme.projects_url) %>"><%= __('index.projects') %></a></span>
