@@ -459,3 +459,6 @@ nav:
 ## License
 
 MIT
+
+> [!NOTE]
+> `source/pdfjs/` is [PDF.js](https://github.com/mozilla/pdf.js) 6.5.438 by Mozilla, licensed under Apache License 2.0 (`source/pdfjs/LICENSE`). Components bundled with it are under the license files in their own folders.
